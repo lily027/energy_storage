@@ -1,0 +1,6 @@
+﻿station_id,station_name,location,installed_date,rated_capacity_kwh,rated_voltage_v,rated_current_a,max_power_kw,c_rate_charge,c_rate_discharge,dod_max_percent,battery_type,initial_soh_percent,cycle_life_expected,calendar_life_years
+ST001,嘉禾县储能电站1号,汕尾县,2025-04-02,2033.01,400,4518.82,1807.53,0.92,2.43,86.1,LFP,98.56,3302,11
+ST002,贵阳市储能电站2号,潮州市,2025-05-15,1151.25,400,2823.9,1129.56,0.85,2.3,92.0,LTO,95.9,5471,14
+ST003,健县储能电站3号,南京县,2024-05-27,4049.06,800,2132.14,1705.71,0.7,1.58,81.1,LTO,95.47,3910,11
+ST004,海燕县储能电站4号,阳县,2025-04-08,4917.67,400,2009.53,803.81,1.15,2.32,92.5,LFP,96.95,6422,9
+ST005,勇县储能电站5号,天津县,2025-05-18,3195.64,800,881.14,704.91,0.78,1.33,92.3,NMC,96.41,3616,9

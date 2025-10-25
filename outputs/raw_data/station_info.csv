@@ -1,0 +1,6 @@
+﻿station_id,station_name,location,installed_date,rated_capacity_kwh,rated_voltage_v,rated_current_a,max_power_kw,c_rate_charge,c_rate_discharge,dod_max_percent,battery_type,initial_soh_percent,cycle_life_expected,calendar_life_years
+ST001,哈尔滨市储能电站1号,浩市,2025-05-22,2414.36,600,3160.62,1896.37,1.28,1.3,83.9,NMC,96.22,4501,11
+ST002,香港县储能电站2号,芳市,2024-02-13,3191.88,800,1026.12,820.9,0.57,1.88,81.2,NMC,98.93,3347,13
+ST003,利市储能电站3号,博县,2025-06-08,3336.07,600,1799.4,1079.64,0.65,2.38,81.0,NMC,95.07,4723,9
+ST004,勇市储能电站4号,艳县,2025-05-27,3998.6,600,3228.33,1937.0,0.51,1.51,88.4,LFP,97.38,7006,10
+ST005,北京市储能电站5号,秀云县,2025-05-11,4228.08,800,2237.19,1789.75,0.53,2.48,83.7,LTO,98.73,3045,12

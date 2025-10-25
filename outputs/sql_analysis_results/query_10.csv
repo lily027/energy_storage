@@ -1,0 +1,4 @@
+﻿battery_type,station_count,avg_soh,avg_efficiency,avg_temperature
+LTO,1,98.73,0.9413,32.07
+NMC,3,96.74,0.9409,32.1
+LFP,1,97.38,0.9408,31.99
